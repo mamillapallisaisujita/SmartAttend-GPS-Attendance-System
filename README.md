@@ -1,12 +1,10 @@
-# SmartAttend-GPS-Attendance-System
-GPS-Based Employee Attendance Management System using FlutterFlow, Firebase and Google Sheets
 # SmartAttend – GPS-Based Employee Attendance Management System
 
-A web-based employee attendance management system built using FlutterFlow, Firebase and Google Sheets, designed to record employee attendance with GPS location verification and automated reporting.
+GPS-Based Employee Attendance Management System using FlutterFlow, Firebase and Google Sheets.
 
 ## Project Overview
 
-SmartAttend helps organizations manage employee attendance digitally. Employees can check in and check out through a web application, while attendance timestamps and GPS coordinates are stored in Firebase and synchronized with Google Sheets.
+SmartAttend is a web-based employee attendance management system developed using FlutterFlow, Firebase and Google Sheets. It helps organizations manage employee attendance digitally through GPS location verification, cloud database storage and automated reporting.
 
 ## Key Features
 
@@ -29,6 +27,18 @@ SmartAttend helps organizations manage employee attendance digitally. Employees 
 | GPS / Geolocation | Location capture |
 | Google Apps Script | Data synchronization |
 | Google Sheets | Attendance reports and dashboard |
+| GitHub | Source code and version control |
+
+## System Architecture
+
+1. FlutterFlow provides the employee-facing web application.
+2. Firebase Authentication manages employee login.
+3. GPS captures the employee's current location.
+4. Geofence validation checks whether the employee is within the configured 900-metre radius.
+5. Cloud Firestore stores attendance records.
+6. Google Apps Script retrieves attendance data through the Firestore REST API.
+7. Google Sheets receives synchronized attendance records.
+8. Formulas calculate working hours, late arrivals, early departures and overtime.
 
 ## Application Workflow
 
@@ -49,6 +59,21 @@ SmartAttend helps organizations manage employee attendance digitally. Employees 
 | Saturday | 10:00 AM – 5:00 PM |
 | Sunday | 10:00 AM – 4:00 PM |
 
+## Screenshots
+
+### Employee Attendance Dashboard
+
+![SmartAttend Employee Attendance Dashboard](screenshots/attendance-dashboard.png)
+
+## Source Code and Documentation
+
+| File | Description |
+|---|---|
+| `scripts/firebase_to_sheets.gs` | Firebase to Google Sheets automation |
+| `lib/custom_functions/is_within_academy_radius.dart` | GPS geofence validation |
+| `firebase/firestore.rules` | Firebase Firestore security rules |
+| `docs/PROJECT_ARCHITECTURE.md` | System architecture and workflow |
+
 ## Project Status
 
 - Web application published.
@@ -58,39 +83,22 @@ SmartAttend helps organizations manage employee attendance digitally. Employees 
 - Automatic Google Sheets synchronization tested.
 - Employee account rollout and additional validation pending.
 
-## Screenshots
-
-Screenshots of the login page, attendance dashboard, Check In / Check Out and Google Sheets reports will be added here.
-
 ## Live Application
 
 The application is deployed using FlutterFlow.
+
+## GitHub Repository
+
+[SmartAttend-GPS-Attendance-System](https://github.com/mamillapallisaisujita/SmartAttend-GPS-Attendance-System)
 
 ## Developer
 
 **Sai Sujita Mamillapalli**
 
-Project: SmartAttend – GPS-Based Employee Attendance Management System
+Project: SmartAttend – GPS-Based Employee Attendance Management System.
 
 ---
 
 *This project was developed as a practical employee attendance automation solution using low-code application development and cloud-based services.*
 
-
-
-## Source Code and Documentation
-
-The repository contains the following project files:
-
-| File | Description |
-|---|---|
-| `scripts/firebase_to_sheets.gs` | Firebase to Google Sheets automation |
-| `lib/custom_functions/is_within_academy_radius.dart` | GPS geofence validation |
-| `firebase/firestore.rules` | Firebase Firestore security rules |
-| `docs/PROJECT_ARCHITECTURE.md` | System architecture and workflow |
-
-## Project Repository
-
-GitHub: https://github.com/mamillapallisaisujita/SmartAttend-GPS-Attendance-System
-
-Note: The application frontend was developed using FlutterFlow. The repository includes the available custom code, automation scripts, security rules and documentation. It does not contain the complete FlutterFlow-generated application source code.
+**Note:** The application frontend was developed using FlutterFlow. This repository contains the available custom code, automation scripts, Firebase security rules and project documentation. It does not contain the complete FlutterFlow-generated application source code.
