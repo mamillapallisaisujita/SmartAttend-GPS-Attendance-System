@@ -61,9 +61,17 @@ SmartAttend is a web-based employee attendance management system developed using
 
 ## Screenshots
 
-### Employee Attendance Dashboard
+### 1. SmartAttend – Mobile Application Preview
 
-![SmartAttend Employee Attendance Dashboard](screenshots/attendance-dashboard.png)
+![SmartAttend Mobile Application](Screenshot%20%28411%29.png)
+
+### 2. SmartAttend – Google Sheets Attendance Report
+
+![SmartAttend Attendance Report](Screenshot%20%28413%29.png)
+
+### 3. SmartAttend – Google Sheets Attendance Report
+
+![SmartAttend Attendance Dashboard](Screenshot%20%28414%29.png)
 
 ## Source Code and Documentation
 
